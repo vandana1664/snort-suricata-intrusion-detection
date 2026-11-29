@@ -1,0 +1,14 @@
+
+# ==========================================
+# Suricata Custom Detection Rules
+# Project: Network Intrusion Detection System
+# ==========================================
+
+# Rule 1: Detect ICMP ping requests
+alert icmp any any -> any any (msg:"COLLEGE DEMO: ICMP Ping Detected"; itype:8; sid:1000001; rev:1;)
+
+# Rule 2: Detect repeated ICMP requests (possible flood activity)
+alert icmp any any -> any any (msg:"COLLEGE DEMO: Possible ICMP Flood Activity"; itype:8; detection_filter:track by_src, count 5, seconds 10; sid:1000002; rev:1;)
+
+# Rule 3: Detect a specific harmless HTTP phishing-demo test URL
+alert http any any -> any any (msg:"COLLEGE DEMO: Suspicious Phishing Test URL"; flow:established,to_server; http.uri; content:"/login?demo=phishing-test"; nocase; sid:1000003; rev:1;)
