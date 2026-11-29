@@ -68,7 +68,7 @@ The complete project documentation includes:
 - Results and observations.
 - Troubleshooting notes.
 
-The PDF documentation will be available in the `docs/` directory.
+[View Complete Project Documentation](Project_Documentation_GitHub.pdf)
 
 ## Important Notes
 
@@ -92,6 +92,28 @@ Navrachana University, Vadodara
 - Generating and replaying PCAP files using Python and Scapy.
 - Troubleshooting IDS configuration and log-generation issues.
 - Comparing Snort and Suricata detection outputs.
+
+## Detection Screenshots
+
+### Snort IDS
+
+**ICMP Ping Detection**
+
+![Snort ICMP Detection](screenshots/snort_icmp_detection.png)
+
+**HTTP GET Detection**
+
+![Snort HTTP Detection](screenshots/snort_http_detection.png)
+
+### Suricata IDS
+
+**ICMP Ping Detection**
+
+![Suricata ICMP Detection](screenshots/suricata_icmp_detection.png)
+
+**HTTP Test URI Detection**
+
+![Suricata HTTP Detection](screenshots/suricata_http_detection.png)
 
 ## Disclaimer
 
